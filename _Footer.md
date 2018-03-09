@@ -1,1 +1,1 @@
-[#119](/lexelby/inkstitch/issues/119)
+Image repository issue for the wiki images > [#119](/lexelby/inkstitch/issues/119)
