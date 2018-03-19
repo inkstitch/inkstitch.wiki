@@ -1,4 +1,4 @@
-## I have downloaded and unzipped the [latest release](https://github.com/lexelby/inkstitch/releases/latest) where do I put it?
+## I have downloaded and unzipped the [latest release](https://github.com/lexelby/inkstitch/releases/latest). Where do I put it?
 
 ![image](https://user-images.githubusercontent.com/11083514/37572872-899a7de0-2b09-11e8-93ed-e4be6228c414.png)
 
