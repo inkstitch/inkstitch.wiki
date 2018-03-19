@@ -8,4 +8,6 @@ You should preferably install in user extensions since this will make it easier 
 
 ## My inkStitch dosen't run!
 
-There are reports from windows users that a
+This is more prone to happen in Windows, since the python is packed into a executable there are reports of anti-virus-software using heuristics that mark the extension as a flase positive. The solution inthese cases is to add the inkstitch extension folder to the exception list on the av program reinstall the extension and try again.
+
+There are user reports [#118](https://github.com/lexelby/inkstitch/issues/118) from windows users that the extension may have trouble with paths that have special characters.
