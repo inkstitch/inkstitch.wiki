@@ -4,9 +4,7 @@
 
 In Inkscape open: edit > preferences > system and check the paths for extensions.
 
-You should preferably install in **USER EXTENSIONS** since this will make it easier to update later.
-
-You should only try the **INKSTITCH EXTENSIONS** path if you are having trouble running inkStitch
+You should preferably install in **USER EXTENSIONS** since this will make it easier to update later, try **INKSTITCH EXTENSIONS** path if you are having trouble running inkStitch.
   
 
 ## My inkStitch dosen't run!
