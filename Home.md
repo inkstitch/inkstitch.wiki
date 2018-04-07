@@ -4,4 +4,6 @@ There is a lot to do here, if you have the skills the will and the time to contr
 
 We have been tagging downloadable related downloadable resources that show up on issues [here](https://github.com/lexelby/inkstitch/issues?q=is%3Aissue+is%3Aopen+label%3A%22downloadable+resources%22)
 
-- [Evan West inkStitch Tutotials - Youtube](https://www.youtube.com/watch?v=w7ZjgxdcAp4&list=PLMNtO24YQeCzjclRoMFO-fZFu4TrZUKs3)
+You can find inkStitch brand logos and test embroidery files [here](https://github.com/lexelby/inkstitch/tree/master/images)
+
+[Evan West inkStitch Tutotials - Youtube](https://www.youtube.com/watch?v=w7ZjgxdcAp4&list=PLMNtO24YQeCzjclRoMFO-fZFu4TrZUKs3)
