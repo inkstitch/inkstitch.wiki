@@ -1,13 +1,15 @@
 ## I have downloaded and unzipped the [latest release](https://github.com/lexelby/inkstitch/releases/latest). Where do I put it?
+*Rev.20180406*
 
 ![image](https://user-images.githubusercontent.com/11083514/37572872-899a7de0-2b09-11e8-93ed-e4be6228c414.png)
 
 In Inkscape open: edit > preferences > system and check the paths for extensions.
 
 You should preferably install in **USER EXTENSIONS** since this will make it easier to update later, try **INKSTITCH EXTENSIONS** path if you are having trouble running inkStitch.
-  
 
-## My inkStitch dosen't run!
+
+## My inkStitch dosen't run! 
+*Rev.20180406*
 
 This is more prone to happen in Windows, since the python is packed into a executable there are reports of anti-virus-software using heuristics that mark the extension as a flase positive. The solution in this cases is to add the inkstitch extension folder to the exception list on the av program reinstall the extension and try again.
 
