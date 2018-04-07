@@ -2,4 +2,4 @@ Welcome to the inkstitch wiki!
 
 There is a lot to do here, if you have the skills the will and the time to contribute some documentation on inkStitch on the wiki please tell us how you can help in this issue > [#121](/lexelby/inkstitch/issues/121)
 
-We have been tagging downloadable related downloadable resources that show up on issues [here] (https://github.com/lexelby/inkstitch/issues?q=is%3Aissue+is%3Aopen+label%3A%22downloadable+resources%22)
+We have been tagging downloadable related downloadable resources that show up on issues [here](https://github.com/lexelby/inkstitch/issues?q=is%3Aissue+is%3Aopen+label%3A%22downloadable+resources%22)
