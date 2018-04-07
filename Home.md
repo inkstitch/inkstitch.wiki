@@ -10,4 +10,4 @@ You can find inkStitch brand logos and test embroidery files [here](https://gith
 
 ----
 
-Check out [Evan West inkStitch Tutotials - Youtube](https://www.youtube.com/watch?v=w7ZjgxdcAp4&list=PLMNtO24YQeCzjclRoMFO-fZFu4TrZUKs3) it is the closest thing to a user manual we have for now
+For now [Evan West inkStitch Tutotials - Youtube](https://www.youtube.com/watch?v=w7ZjgxdcAp4&list=PLMNtO24YQeCzjclRoMFO-fZFu4TrZUKs3) it is the closest thing to a user manual we have for now
