@@ -1,11 +1,11 @@
 ## I have downloaded and unzipped the [latest release](https://github.com/lexelby/inkstitch/releases/latest). Where do I put it?
-*Rev.20180406*
+*Rev.20180420*
 
 ![image](https://user-images.githubusercontent.com/11083514/37572872-899a7de0-2b09-11e8-93ed-e4be6228c414.png)
 
 In Inkscape open: edit > preferences > system and check the paths for extensions.
 
-You should preferably install in **USER EXTENSIONS** since this will make it easier to update later, try **INKSTITCH EXTENSIONS** path if you are having trouble running inkStitch.
+You should preferably install in **USER EXTENSIONS** since this will make it easier to update later, try **INKSCAPE EXTENSIONS** path if you are having trouble running inkStitch.
 
 
 ## My inkStitch dosen't run! 
