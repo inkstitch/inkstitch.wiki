@@ -8,7 +8,7 @@ We have been tagging downloadable related downloadable resources that show up on
 
 You can find inkStitch brand logos and test embroidery files [here](https://github.com/lexelby/inkstitch/tree/master/images)
 
-If you know programming and want to help check the [FEATURE REQUEST](https://github.com/lexelby/inkstitch/issues?q=is%3Aissue+is%3Aopen+label%3A%22feature+request%22) and [BUG REPORTS](https://github.com/lexelby/inkstitch/issues?q=is%3Aissue+is%3Aopen+label%3Abug) lists
+If you know programming and want to help check the [FEATURE REQUEST](https://github.com/lexelby/inkstitch/issues?q=is%3Aissue+is%3Aopen+label%3A%22feature+request%22) and [BUG REPORTS](https://github.com/lexelby/inkstitch/issues?q=is%3Aissue+is%3Aopen+label%3Abug) list
 
 ----
 
